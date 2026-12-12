@@ -94,11 +94,12 @@
     };
   }
 
-  // The metals that would displace a given metal from its salt.
+  // The metals that would displace a given metal from its salt. Hydrogen sits in the series but it is
+  // not a metal you drop into a solution, so it is left out of the list.
   function metalsThatDisplace(saltMetal) {
     var b = position(saltMetal);
     var out = [];
-    for (var i = 0; i < b; i++) out.push(SERIES[i].symbol);
+    for (var i = 0; i < b; i++) if (SERIES[i].symbol !== 'H') out.push(SERIES[i].symbol);
     return out;
   }
 

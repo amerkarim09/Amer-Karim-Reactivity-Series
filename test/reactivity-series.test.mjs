@@ -64,6 +64,7 @@ test("who can displace a given metal", () => {
   assert.ok(forCopper.indexOf("Zn") >= 0);
   assert.ok(forCopper.indexOf("Fe") >= 0);
   assert.ok(forCopper.indexOf("Ag") < 0, "silver is below copper");
+  assert.ok(forCopper.indexOf("H") < 0, "hydrogen is in the series but is not a metal you add to a solution");
   assert.equal(R.metalsThatDisplace("K").length, 0, "nothing displaces potassium");
 });
 
