@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-reactivity-series",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The reactivity series by Amer Karim: which metal displaces which from its salt, which metals react with dilute acids, and the equation that comes out",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
